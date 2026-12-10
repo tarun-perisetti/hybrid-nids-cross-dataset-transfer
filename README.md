@@ -74,6 +74,7 @@ If you use this code or the results, please cite the paper:
 Perisetti, T. N. S., Dangi, D., and Jain, S. (2026). Cross-Dataset Transfer Behaviour of Hybrid Network Intrusion Detectors: A Benchmark with Evolutionary Hyperparameter Optimisation. Pattern Recognition Letters. https://doi.org/10.1016/j.patrec.2026.12.011
 
 ## BibTeX:
+```
 @article{perisetti2026crossdataset,
   title   = {Cross-Dataset Transfer Behaviour of Hybrid Network Intrusion Detectors: A Benchmark with Evolutionary Hyperparameter Optimisation},
   author  = {Perisetti, Tarun Naga Sai and Dangi, Dharmendra and Jain, Sourabh},
@@ -81,5 +82,6 @@ Perisetti, T. N. S., Dangi, D., and Jain, S. (2026). Cross-Dataset Transfer Beha
   year    = {2026},
   doi     = {10.1016/j.patrec.2026.12.011}
 }
+```
 
 ## Archived version of the code used in the paper: https://doi.org/
