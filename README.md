@@ -1,6 +1,6 @@
 # Cross-dataset transfer of hybrid network intrusion detectors
 
-Code, configuration and per-seed results for the paper "Cross-Dataset Transfer Behaviour of Hybrid Network Intrusion Detectors: A Benchmark with Evolutionary Hyperparameter Optimisation" (Pattern Recognition Letters, under revision).
+Code, configuration and per-seed results for the paper "Cross-Dataset Transfer Behaviour of Hybrid Network Intrusion Detectors: A Benchmark with Evolutionary Hyperparameter Optimisation" (Pattern Recognition Letters, 2026, https://doi.org/10.1016/j.patrec.2026.12.011).
 
 A calibrated supervised Stage-1 classifier (Random Forest or XGBoost) is followed by an anomaly detector fitted on source-normal flows only (autoencoder, Isolation Forest or variational autoencoder), with fixed hyperparameters or tuned by GA, PSO or DE. Fourteen configurations are trained on one dataset and evaluated within it and on the other two, without retraining or recalibration.
 
@@ -67,3 +67,19 @@ python scripts/make_figures.py results aggregated figures
 ## Protocol summary
 
 Stratified 64/8/8/20 split (train, optimisation-validation, calibration, test) per source; Platt scaling on the optimisation-validation part; tau1 and tau2 chosen on the calibration part; MinMax scaler fitted on source-normal training flows; cross-dataset evaluation on the whole cleaned target dataset. Evolutionary search: population 5, 8 generations, candidate training of at most 15 epochs, final retraining of at most 50 epochs.
+
+## Citation
+If you use this code or the results, please cite the paper:
+
+Perisetti, T. N. S., Dangi, D., and Jain, S. (2026). Cross-Dataset Transfer Behaviour of Hybrid Network Intrusion Detectors: A Benchmark with Evolutionary Hyperparameter Optimisation. Pattern Recognition Letters. https://doi.org/10.1016/j.patrec.2026.12.011
+
+## BibTeX:
+@article{perisetti2026crossdataset,
+  title   = {Cross-Dataset Transfer Behaviour of Hybrid Network Intrusion Detectors: A Benchmark with Evolutionary Hyperparameter Optimisation},
+  author  = {Perisetti, Tarun Naga Sai and Dangi, Dharmendra and Jain, Sourabh},
+  journal = {Pattern Recognition Letters},
+  year    = {2026},
+  doi     = {10.1016/j.patrec.2026.12.011}
+}
+
+## Archived version of the code used in the paper: https://doi.org/
